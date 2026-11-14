@@ -1,0 +1,7 @@
+
+Core AWS Services & Capabilities
+
+• Compute: Amazon EC2 for virtual servers, AWS Lambda for serverless event-driven code execution, and Elastic Beanstalk.
+• Storage & Content Delivery: Amazon S3 for scalable object storage and Amazon CloudFront for low-latency content distribution.
+• Databases: Amazon RDS for relational databases and Amazon DynamoDB for NoSQL database workloads.
+• AI & Machine Learning: Amazon SageMaker and custom AI/generative models like Amazon Nova.
