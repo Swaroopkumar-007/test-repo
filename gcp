@@ -1,0 +1,5 @@
+P stands for Google Cloud Platform (now widely referred to as Google Cloud), Google's suite of cloud computing services for building, deploying, and scaling applications and data workloads. It runs on Google's global infrastructure and competes directly with Amazon Web Services (AWS) and Microsoft Azure.
+
+Core Services
+
+• Compute: Compute Engine (virtual machines, GPUs, TPUs, and Axion processors), Google Kubernetes Engine (GKE), Cloud Run (serverless containers), and App Engine.
