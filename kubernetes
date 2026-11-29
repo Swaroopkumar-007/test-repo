@@ -1,0 +1,5 @@
+Kubernetes (often abbreviated as K8s) is an open-source container orchestration system that automates deploying, scaling, and managing containerized applications across clusters of machines. Originally created by Google and now maintained by the Cloud Native Computing Foundation (CNCF), it runs on bare metal, virtual machines, on-premises data centers, and public or hybrid clouds.
+
+Core Concepts
+
+• Cluster: A set of machines (nodes) managed together to run containerized workloads.
