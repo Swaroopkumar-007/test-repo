@@ -5,3 +5,5 @@ Core AWS Services & Capabilities
 • Storage & Content Delivery: Amazon S3 for scalable object storage and Amazon CloudFront for low-latency content distribution.
 • Databases: Amazon RDS for relational databases and Amazon DynamoDB for NoSQL database workloads.
 • AI & Machine Learning: Amazon SageMaker and custom AI/generative models like Amazon Nova.
+• Service search & categories: Find and launch over 200 services—such as EC2, S3, RDS, and Lambda—by searching or browsing categories.
+• Region selector: Switch between AWS geographic regions (including nearby options like Asia Pacific Mumbai and Hyderabad). Note that some services, like S3, operate globally.
