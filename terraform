@@ -1,0 +1,8 @@
+Terraform is an infrastructure-as-code (IaC) software tool created by HashiCorp that lets you define, provision, and manage cloud, on-premises, and SaaS infrastructure using declarative configuration files (HCL or JSON).
+
+How It Works
+
+• Write: Define desired resources (compute, storage, networking, DNS, SaaS) in .tf configuration files.
+• Plan: Run terraform plan to preview what will be created, changed, or destroyed.
+• Apply: Run terraform apply to execute the changes and update the state file tracking your infrastructure.
+
