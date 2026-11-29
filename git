@@ -1,0 +1,7 @@
+
+How It Works
+
+• Snapshots & History: Git saves project snapshots (commits) with unique hash IDs rather than only tracking line-by-line edits, letting you inspect history or revert changes.
+• Distributed Copies: Every developer's local machine holds a full repository copy and history, enabling offline work and remote syncing on platforms like GitHub, GitLab, or Bitbucket.
+• Branching & Merging: Branches let you isolate features or experiments and merge them safely into the main codebase.
+
