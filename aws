@@ -7,3 +7,8 @@ Core AWS Services & Capabilities
 • AI & Machine Learning: Amazon SageMaker and custom AI/generative models like Amazon Nova.
 • Service search & categories: Find and launch over 200 services—such as EC2, S3, RDS, and Lambda—by searching or browsing categories.
 • Region selector: Switch between AWS geographic regions (including nearby options like Asia Pacific Mumbai and Hyderabad). Note that some services, like S3, operate globally.
+
+• uploaded photos or files, and supports real-time voice conversations.
+• Search & Research: Performs web searches and multi-step research to gather and compare information.
+• Coding & Workflows: Helps write, debug, and run code, build projects, and automate multi-step tasks.
+• Models: Uses O

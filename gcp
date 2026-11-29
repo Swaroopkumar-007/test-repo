@@ -2,4 +2,13 @@ P stands for Google Cloud Platform (now widely referred to as Google Cloud), Goo
 
 Core Services
 
-• Compute: Compute Engine (virtual machines, GPUs, TPUs, and Axion processors), Google Kubernetes Engine (GKE), Cloud Run (serverless containers), and App Engine.
+• Compute: Compute Engine (virtual machines, GPUs, TPUs, and Axion processors), Google Kubernetes Engine (GKE), Cloud Run (serverless containers), and App Engine
+.
+• Coding & Workflows: Helps write, debug, and run code, build projects, and automate multi-step tasks.
+• Models: Uses OpenAI's GPT models—including recent releases like GPT-6.2 Astra (for complex projects and research) and GPT-6.2 Sol (for everyday tasks).
+
+Plans & Availability
+
+• Free Plan: Offers everyday chat with usage limits on image generation, memory, and advanced tools.
+• Paid Plans: Individual and team tiers (such as Go, Plus, Pro, Business, and Enterprise) expand usage limits, memory, stora
+
