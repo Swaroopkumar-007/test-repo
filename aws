@@ -12,3 +12,10 @@ Core AWS Services & Capabilities
 • Search & Research: Performs web searches and multi-step research to gather and compare information.
 • Coding & Workflows: Helps write, debug, and run code, build projects, and automate multi-step tasks.
 • Models: Uses O
+Linux is a family of free, open-source, Unix-like operating systems built around the Linux kernel, first released on September 17, 1991, by Linus Torvalds.
+
+How Linux Works
+
+• Linux kernel: The core layer that communicates with hardware and manages memory, processes, files, and devices.
+• System user space & tools: Command-line shells (like Bash), system libraries, background daemons, and GNU utilities that let users and software control the system.
+• Distributions (distros): Complete operating systems that bundle the Linux kernel with packages, desktop environments (like GNOME or KDE Plasma), and package managers—such as Ubuntu, Debian, Fedora, Linux Mint, Arch Linux, and Red Hat Enterprise Linux.
