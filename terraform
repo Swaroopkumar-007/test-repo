@@ -5,4 +5,16 @@ How It Works
 • Write: Define desired resources (compute, storage, networking, DNS, SaaS) in .tf configuration files.
 • Plan: Run terraform plan to preview what will be created, changed, or destroyed.
 • Apply: Run terraform apply to execute the changes and update the state file tracking your infrastructure.
+Terraform is an infrastructure-as-code (IaC) software tool created by HashiCorp (acquired by IBM in February 2025) that lets you define, provision, and version cloud and on-premises infrastructure using declarative configuration files.
+
+How It Works
+
+Terraform uses HashiCorp Configuration Language (HCL) or JSON to describe desired resources—such as virtual machines, networks, storage, DNS entries, and SaaS services. It tracks deployed infrastructure in a state file and interacts with APIs through providers (such as AWS, Azure, Google Cloud, and Kubernetes).
+Typical CLI workflow:
+Terraform is an infrastructure-as-code (IaC) software tool created by HashiCorp (acquired by IBM in February 2025) that lets you define, provision, and version cloud and on-premises infrastructure using declarative configuration files.
+
+How It Works
+
+Terraform uses HashiCorp Configuration Language (HCL) or JSON to describe desired resources—such as virtual machines, networks, storage, DNS entries, and SaaS services. It tracks deployed infrastructure in a state file and interacts with APIs through providers (such as AWS, Azure, Google Cloud, and Kubernetes).
+Typical CLI workflow:
 
