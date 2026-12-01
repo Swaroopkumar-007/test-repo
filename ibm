@@ -1,0 +1,8 @@
+
+Key Concepts
+
+• Image: A read-only template with instructions and dependencies used to create containers.
+• Container: A runnable, isolated instance of an image.
+• Dockerfile: A text file containing step-by-step instructions to build an image.
+• Docker Engine: The core runtime (dockerd daemon and CLI) that builds and runs containers.
+• Docker Hub: A cloud registry for storing, sharing, and pulling container images.
