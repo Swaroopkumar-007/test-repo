@@ -1,5 +1,21 @@
 Docker is a software platform that uses operating system-level virtualization to package, run, and manage applications inside lightweight, isolated units called containers. Developed by Docker, Inc. and first open-sourced in 2013, it ensures software runs consistently across different development, testing, and production environments.Docker is a software platform that uses operating system-level virtualization to package, run, and manage applications inside lightweight, isolated units called containers. Developed by Docker, Inc. and first open-sourced in 2013, it ensures software runs consistently across different development, testing, and production environments.
+<<<<<<< Updated upstream
 • Dockerfile: A text file containing step-by-step instructions for building an image.
 • Image: A read-only blueprint or template containing application code, runtime, libraries, and configuration.
 • Container: A running, isolated instance created from an image.
 • Docker Engine: The core runtime (dockerd daemon, API, and CLI) that builds and runs containers.
+=======
+<<<<<<< Updated upstream
+
+=======
+• Dockerfile: A text file containing step-by-step instructions for building an image.
+• Image: A read-only blueprint or template containing application code, runtime, libraries, and configuration.
+• Container: A running, isolated instance created from an image.
+• Docker Engine: The core runtime (dockerd daemon, API, and CLI) that builds and runs containers• Docker Hub / Registry: A repository for storing and sharing container images.
+• Volumes & Compose: Volumes persist data beyond a container's lifecycle, while Docker Compose defines and runs multi-container applications.
+
+Usage Examples
+
+• Standardizing environments: Packaging an app with its exact dependencies so it behaves identically on a developer laptop, in testing, and in production..
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
