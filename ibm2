@@ -1,0 +1,10 @@
+
+cker Engine: The core runtime (dockerd daemon and CLI) that builds and runs containers.
+• Docker Hub: A cloud registry for storing, sharing, and pulling container images.
+• Docker Compose: A tool for defining and running multi-container applications.
+
+Common Usage Examples
+
+• Consistent environments: Packaging code, runtimes, and libraries together so an app runs the same way on a developer's laptop, in testing, and in production.
+• Microservices and multi-service apps: Running a web frontend, backend API, and database (such as Redis or MongoDB) in separate, isolated containers.
+• CI/CD pipelines: Building and testing code in clean, repeata
